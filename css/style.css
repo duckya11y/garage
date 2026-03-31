@@ -1,0 +1,42 @@
+body
+{
+    background-color: #212124;
+}
+
+.link
+{
+   color:black;
+   text-decoration: none; 
+   background-color: none;
+}
+
+#navbar
+{
+    background-color: #e84855;
+}
+
+.kaartje
+{
+    background-color: #f9dc5c;
+}
+
+.btn-outline-info
+{
+    text-align: center;
+}
+
+/*212124*/
+
+.letter
+{
+    color:aqua;
+    text-decoration: none; 
+    background-color: none;
+}
+
+.letterswantzwartopzwartisnietechttelezenmaareenzwarteachergrondzieterwelmooiuitvindik
+{
+    color: azure;
+    text-decoration: none; 
+    background-color: none;
+}
